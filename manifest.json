@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-updater",
+  "name": "Awesome-OS Atomic Capability Updater",
+  "version": "0.0.0-te0f94d9d.bfcbf624.2fce4589.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Atomic A/B OCI-CAS capability updater with SemVer-Triplet ABI diffing, lifecycle hooks, and generation rollback.",
+  "kinds": [
+    "bar-widget",
+    "service"
+  ],
+  "isolation": "section",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO",
+    "PROCESS_JOB_TREE"
+  ],
+  "provides": [
+    "updater.diffLock",
+    "updater.planGeneration",
+    "updater.runHooks",
+    "updater.rollback"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "e0f94d9d",
+    "signature": "bfcbf624",
+    "impl": "2fce4589"
+  }
+}

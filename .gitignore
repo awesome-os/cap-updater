@@ -1,0 +1,4 @@
+dist/
+.b8g-cas/
+.buildchain/
+node_modules/

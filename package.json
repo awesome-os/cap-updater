@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-updater",
+  "version": "0.0.0-te0f94d9d.bfcbf624.2fce4589.0",
+  "type": "module",
+  "description": "Awesome-OS atomic A/B OCI-CAS capability updater and lifecycle hooks service",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/updater.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-updater (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-te0f94d9d.bfcbf624.2fce4589.0
+abi=e0f94d9d
+signature=bfcbf624
+impl=2fce4589
+version=0.0.0-te0f94d9d.bfcbf624.2fce4589.0
+release=https://github.com/awesome-os/cap-updater/releases/download/v0.0.0-te0f94d9d.bfcbf624.2fce4589.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=239ef5059e869f6fc9be45b3ffbe4b3e47da87e2ace5fb6c554c5e8f36fb2872
+linux_x86_64=239ef5059e869f6fc9be45b3ffbe4b3e47da87e2ace5fb6c554c5e8f36fb2872
+linux_aarch64=239ef5059e869f6fc9be45b3ffbe4b3e47da87e2ace5fb6c554c5e8f36fb2872
+darwin_arm64=239ef5059e869f6fc9be45b3ffbe4b3e47da87e2ace5fb6c554c5e8f36fb2872
